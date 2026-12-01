@@ -1,30 +1,34 @@
-# Fulfillment Hub — XYZ Operations Analyst Take-Home
+# Fulfillment Hub V2 – Order & Inventory Risk Dashboard
 
-A lightweight Streamlit prototype designed to improve visibility and exception handling in XYZ's e-commerce fulfillment workflow.
+A lightweight Streamlit-based warehouse operations dashboard built using Python, Pandas, NumPy and Streamlit.
 
-## Problem Focus
+## Overview
 
-The prototype focuses on four operational problems from the assignment:
+Fulfillment Hub V2 builds on my earlier version by introducing rule-based operational risk monitoring and explainable recommendations for order fulfilment and inventory management.
 
-1. Lack of order status visibility
-2. Priority orders and shipment deadlines being missed
-3. Inventory mismatch and stock needing transfer from the secondary warehouse
-4. Operational exceptions being handled informally and forgotten
+## Key Features
 
-The goal is not to build a full ERP system. The goal is to give the office and warehouse teams one simple place to see what needs attention first.
+- **Dashboard:** Track total orders, priority orders, overdue orders and stock-blocked orders.
+- **Order Risk Intelligence:** Identify high-, medium- and low-risk orders using rule-based scoring.
+- **Inventory Risk Intelligence:** Monitor stock levels across warehouses and identify critical inventory.
+- **Smart Replenishment:** Recommend stock transfers and replenishment quantities.
+- **Exception Management:** Identify operational exceptions, filter by severity and view recommended actions.
+- **Analytics:** Visualize order risks and exception categories.
 
-## Features
+## Technology Stack
 
-- Dashboard showing order, priority, overdue, stock-blocked, and staging metrics
-- Order queue with search and filters
-- Priority and shipment-deadline visibility
-- Inventory view showing Main WH and Secondary WH stock
-- Transfer-needed and low-stock flags
-- Exception queue with recommended actions
-- Fictional sample data for demonstration
+- Python
+- Pandas
+- NumPy
+- Streamlit
+
+## Project Data
+
+This prototype uses fictional sample data for demonstration purposes. Risk scores and recommendations are based on predefined business rules, not machine learning models.
 
 ## Run Locally
 
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
+```
